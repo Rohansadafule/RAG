@@ -1,0 +1,25 @@
+Introduction to Machine Learning Machine Learning (ML) is a subset of Artificial Intelligence (AI) that enables systems to learn from data and improve performance without being explicitly programmed. Instead of following fixed rules, ML models identify patterns in data and make predictions or decisions.
+
+How Machine Learning Works
+Data is collected and prepared
+A model is trained using algorithms
+The model learns patterns from data
+Predictions are made on new data
+
+Types of Machine Learning
+Supervised Learning – Uses labeled data (e.g., classification, regression)
+Unsupervised Learning – Finds patterns in unlabeled data (e.g., clustering)
+Reinforcement Learning – Learns through rewards and penalties
+
+Applications of Machine Learning
+Recommendation systems (Netflix, Amazon)
+Image and speech recognition
+Fraud detection
+Chatbots and virtual assistants
+Predictive analytics
+
+Why Machine Learning is Important
+Automates decision-making
+Improves accuracy over time
+Handles large volumes of data
+Powers modern AI and GenAI systems
